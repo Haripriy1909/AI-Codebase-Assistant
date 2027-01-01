@@ -28,7 +28,7 @@ EMBED = os.getenv("GEMINI_EMBED_MODEL", "gemini-embedding-001")
 
 DIM = 768  # must match vector(768) in prisma/schema.prisma
 
-KEY = ""
+KEY = need("GEMINI_API_KEY")
 
 
 ai = genai.Client(api_key=KEY) if KEY else None
